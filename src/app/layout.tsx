@@ -23,6 +23,23 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <body className="bg-bg text-text-primary font-sans antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Joombricks",
+              url: "https://joombricks.com",
+              description:
+                "AI startup studio and e-commerce operation",
+              foundingLocation: {
+                "@type": "Place",
+                address: "McLean, VA",
+              },
+            }),
+          }}
+        />
         {children}
       </body>
     </html>
