@@ -21,7 +21,7 @@ export function ContactForm() {
     };
 
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("https://formspree.io/f/xojpbwpp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
@@ -120,10 +120,10 @@ export function ContactForm() {
           <p className="text-text-secondary text-center text-sm mt-6">
             Or email directly:{" "}
             <a
-              href="mailto:hello@joombricks.com"
+              href="mailto:info@joombricks.com"
               className="text-gold hover:text-gold-hover transition-colors"
             >
-              hello@joombricks.com
+              info@joombricks.com
             </a>
           </p>
         </ScrollReveal>
